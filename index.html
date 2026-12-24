@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CleanPro Services — Home &amp; Office Cleaning</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,Arial,sans-serif;color:#1e2a3a;line-height:1.6}
+  header{background:linear-gradient(135deg,#0ea5e9,#0369a1);color:#fff;padding:18px 0}
+  .wrap{max-width:960px;margin:0 auto;padding:0 22px}
+  nav{display:flex;justify-content:space-between;align-items:center}
+  .logo{font-weight:700;font-size:1.2rem}
+  nav a{color:#e0f2fe;margin-left:18px;text-decoration:none;font-size:.92rem}
+  .hero{padding:70px 0;text-align:center}
+  .hero h1{font-size:2.3rem;margin-bottom:12px}
+  .hero p{max-width:520px;margin:0 auto 22px;color:#e0f2fe}
+  .cta{display:inline-block;background:#fff;color:#0369a1;font-weight:700;padding:12px 26px;border-radius:8px;text-decoration:none}
+  section{padding:54px 0}
+  h2{text-align:center;margin-bottom:30px;color:#0c4a6e}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+  .card{background:#f0f9ff;border:1px solid #bae6fd;border-radius:12px;padding:22px;text-align:center}
+  .card .ico{font-size:2rem}
+  .card h3{margin:8px 0 6px;font-size:1.05rem}
+  .card p{font-size:.9rem;color:#475569}
+  .price{background:#0c4a6e;color:#fff;border-radius:14px;padding:34px 26px;text-align:center}
+  .price h3{font-size:1.3rem;margin-bottom:6px}
+  .price .amt{font-size:2rem;font-weight:700;color:#7dd3fc}
+  form{max-width:420px;margin:0 auto;background:#f0f9ff;border:1px solid #bae6fd;border-radius:12px;padding:24px}
+  label{font-size:.88rem;font-weight:600}
+  input,textarea{width:100%;padding:10px;margin:6px 0 14px;border:1px solid #cbd5e1;border-radius:8px;font:inherit}
+  button{width:100%;background:#0369a1;color:#fff;border:none;padding:12px;border-radius:8px;font:inherit;font-weight:700;cursor:pointer}
+  footer{background:#0c4a6e;color:#e0f2fe;text-align:center;padding:22px;font-size:.88rem}
+  .tel{display:block;text-align:center;font-size:1.15rem;font-weight:700;color:#0369a1;margin-top:16px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="logo">🧹 CleanPro Services</div>
+    <nav><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#quote">Get a Quote</a></nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>A Cleaner Home, Without Lifting a Finger</h1>
+    <p>Trusted home and office cleaning with insured, background-checked cleaners.
+       Book online in under 2 minutes.</p>
+    <a class="cta" href="#quote">Get My Free Quote</a>
+    <a class="tel" href="tel:+15551234567">📞 (555) 123-4567 — Call or Text</a>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card"><div class="ico">🏠</div><h3>Home Cleaning</h3><p>Regular weekly or one-time deep cleans — kitchen, bathrooms, bedrooms and living areas.</p></div>
+      <div class="card"><div class="ico">🏢</div><h3>Office Cleaning</h3><p>Keep your workspace spotless before or after office hours, on a schedule that suits you.</p></div>
+      <div class="card"><div class="ico">✨</div><h3>Deep Cleaning</h3><p>Move-in / move-out and seasonal deep cleans — every corner, inside appliances included.</p></div>
+      <div class="card"><div class="ico">🪟</div><h3>Windows &amp; Extras</h3><p>Interior windows, carpet shampoo and fridge/oven cleaning as affordable add-ons.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2>Simple, Honest Pricing</h2>
+    <div class="grid">
+      <div class="price"><h3>Standard Clean</h3><div class="amt">$89</div><p>Up to 2 bedrooms · ~2.5 hrs</p></div>
+      <div class="price"><h3>Deep Clean</h3><div class="amt">$149</div><p>Top-to-bottom · ~4 hrs</p></div>
+      <div class="price"><h3>Move In/Out</h3><div class="amt">$199</div><p>Empty property · inside appliances</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="quote">
+  <div class="wrap">
+    <h2>Request a Free Quote</h2>
+    <form onsubmit="event.preventDefault();this.innerHTML='<h3 style=\'color:#0369a1;text-align:center\'>✅ Thanks! We will contact you within 24 hours.</h3>'">
+      <label>Full Name</label><input required placeholder="Juan Dela Cruz">
+      <label>Email</label><input type="email" required placeholder="you@email.com">
+      <label>Phone</label><input required placeholder="(555) 000-0000">
+      <label>What do you need cleaned?</label><textarea rows="3" placeholder="e.g., 3-bedroom house, one-time deep clean"></textarea>
+      <button type="submit">Send My Request</button>
+    </form>
+  </div>
+</section>
+
+<footer>CleanPro Services — Demo website built by Nelvin Faustino, Freelance Web Developer</footer>
+</body>
+</html>
